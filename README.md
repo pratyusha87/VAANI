@@ -2,7 +2,24 @@
 
 **Speak naturally. Bank securely.**
 
-VAANI is a banking prototype with English, Hindi and Hinglish controls. Try the conversation screen, explore the dashboard or practise a simulated card request. All examples in the original demo use fictional records. No real bank is connected.
+## Start with the integrated voice workspace
+
+The [integrated application](integrated/) supports on-device voice and text in English, Hindi and Hinglish. It adds slower spoken replies, editable transcripts, independent simulated approval, debit action previews, agent handover and redacted Insights.
+
+1. From this checkout, open PowerShell and run `Set-Location integrated`.
+2. Follow the [setup and testing guide](integrated/README.md) to start the fictional demo. Use a separate window for operator approval.
+3. Install [local speech models](integrated/MODELS.md) before voice testing. You can try text banking first without models or API keys.
+
+| Project | Use it for |
+| --- | --- |
+| [integrated/](integrated/README.md) | Local speech, independent approval, verified simulated card changes, testing and handover |
+| [VAANI/](VAANI/README.md) | The original React design and browser speech demo |
+
+Run one project at a time. Both use ports 5173 and 8000, and each frontend needs its own matching backend. No real bank is connected. Use only fictional information for testing.
+
+### Try a voice turn
+
+After demo approval, select **Talk to Vaani** and say “Block my debit card.” When asked, say “Temporarily.” Check the preview and select **Cancel**. No card change should be recorded. You can also try “मेरे बचत खाते का बैलेंस बताइए” or “Meri fixed deposit ki details batao.”
 
 ## Run the original demo
 

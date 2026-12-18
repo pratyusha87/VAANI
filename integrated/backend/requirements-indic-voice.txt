@@ -1,0 +1,2 @@
+-r requirements-local-voice.txt
+sherpa-onnx==2.0.4
